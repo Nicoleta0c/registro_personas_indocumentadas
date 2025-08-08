@@ -34,7 +34,7 @@ apk: https://www.mediafire.com/file/e1jku2w0sdteprt/app-debug.apk/file
 
 Organización del proyecto
 
-5- main.dart: 
+4- main.dart: 
 db/database_helper.dart: Manejo de la base de datos local
 
 models/persona.dart y models/agente.dart: Definición de los modelos de datos
