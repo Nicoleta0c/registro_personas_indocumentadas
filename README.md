@@ -1,24 +1,36 @@
-Funciones destacadas
+1- Funciones destacadas
 
 Agregar persona: Permite ingresar información rapida y sencilla de la persona indocumentada detectada
+
 Listado dinamico: Muestra todas las personas registradas, con posibilidad de acceder a los detalles para revisar la informacion guardada
+
 Editar datos del agente: Desde la sección “Acerca de” se puede actualizar la foto, nombre, matricula y una frase motivadora 
+
 Eliminar todos los datos: Un boton para borrar todos los registros guardados, garantizando que no quede información sensible 
 
-Tecnologías utilizadas
+2- Tecnologías utilizadas
 
 Flutter 
-SQLite
-Paquetes para manejo de fechas y rutas.
 
-Cómo usarla
+SQLite
+
+Paquetes para manejo de fechas y rutas
+
+3- Cómo usarla
 
 Descarga el apk o clona el repo
-Corre flutter pub get para instalar las dependencias.
+
+Corre flutter pub get para instalar las dependencias
+
 Ejecuta la app en un emulador o dispositivo con flutter run
+
 Desde la pantalla principal, registra personas o revisa los datos guardados
+
 En “Acerca de”, registra o actualiza la información del agente para personalizar la app
+
 Al terminar lautiliza el boton “Borrar Todo” para eliminar los registros y proteger la informacion
+
+apk: https://www.mediafire.com/file/e1jku2w0sdteprt/app-debug.apk/file
 
 Organización del proyecto
 
