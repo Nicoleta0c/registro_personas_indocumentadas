@@ -69,7 +69,6 @@ class DetallePage extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // Header con ícono
                       Row(
                         children: [
                           Container(
@@ -124,7 +123,7 @@ class DetallePage extends StatelessWidget {
                       ),
                       const SizedBox(height: 24),
                       
-                      // Descripción
+                      // Descripcion
                       Container(
                         width: double.infinity,
                         padding: const EdgeInsets.all(16),

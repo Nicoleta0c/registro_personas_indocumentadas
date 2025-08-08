@@ -149,7 +149,7 @@ class _RegistroPageState extends State<RegistroPage> {
                     ),
                     const SizedBox(height: 16),
 
-                    // Descripción
+                    // Descripcion
                     _buildTextField(
                       controller: _descripcionCtrl,
                       label: "Descripción del Encuentro",
@@ -160,7 +160,6 @@ class _RegistroPageState extends State<RegistroPage> {
                     ),
                     const SizedBox(height: 24),
 
-                    // Info adicional
                     Container(
                       padding: const EdgeInsets.all(16),
                       decoration: BoxDecoration(
@@ -193,7 +192,6 @@ class _RegistroPageState extends State<RegistroPage> {
                     ),
                     const SizedBox(height: 24),
 
-                    // Botón Guardar
                     SizedBox(
                       width: double.infinity,
                       child: ElevatedButton.icon(
